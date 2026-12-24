@@ -1,0 +1,30 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.metadata
+
+# Android
+android/.gradle/
+android/local.properties
+android/app/debug
+android/app/profile
+android/app/release
+
+# `build.gradle.kts` reads the former and refuses to sign without it.
+android/key.properties
+*.jks
+*.keystore
+
+# libsodium is built from source; neither the build tree nor the resulting .so
+# is committed — `tool/build_libsodium.sh` reproduces both.
+.build/
+android/app/src/main/jniLibs/
+
+# macOS
+.DS_Store
+.font-src/

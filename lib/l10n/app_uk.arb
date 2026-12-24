@@ -1,0 +1,269 @@
+{
+  "@@locale": "uk",
+  "secretFieldLabel": "",
+  "@secretFieldLabel": {
+    "description": "The key exists so the accessibility label can be set without putting a visible string on screen."
+  },
+  "secretFieldSemantics": "Поле",
+  "@secretFieldSemantics": {
+    "description": "Read by TalkBack for the obscured field. Deliberately says nothing about what the app is or what the field is for — a screen reader is audible to anyone nearby."
+  },
+  "confirmSemantics": "Підтвердити",
+  "@confirmSemantics": {
+    "description": "Read by TalkBack for the confirm control."
+  },
+  "noteFieldSemantics": "Текст",
+  "@noteFieldSemantics": {
+    "description": "Read by TalkBack for the note screen's field. A screen reader is audible to anyone nearby, so it names the control and says nothing about what the application is or what is being written."
+  },
+  "noteEditSemantics": "Редагувати",
+  "@noteEditSemantics": {
+    "description": "Read by TalkBack for the note screen's control while the note is being viewed."
+  },
+  "noteSaveSemantics": "Зберегти",
+  "@noteSaveSemantics": {
+    "description": "Read by TalkBack for the same control once the note is being edited."
+  },
+  "recordStartSemantics": "Записати",
+  "recordStopSemantics": "Зупинити",
+  "@recordStopSemantics": {
+    "description": "Read by TalkBack for the same control once recording has started. Two keys rather than one, because the control does two things and an accessibility service reads the label, not the icon."
+  },
+  "shutterSemantics": "Зняти",
+  "@shutterSemantics": {
+    "description": "Read by TalkBack for the camera screen's shutter."
+  },
+  "flipCameraSemantics": "Інша камера",
+  "@flipCameraSemantics": {
+    "description": "Read by TalkBack for the camera screen's front/back toggle."
+  },
+  "unlockFailed": "Не вдалося",
+  "@unlockFailed": {
+    "description": "The ONLY failure string in the application. A wrong secret, no such space, a corrupt root, an exhausted probe chain, a full container, an unsupported format version and an unavailable Keystore all produce this exact text."
+  },
+  "working": "",
+  "@working": {
+    "description": "The working state shows an indeterminate indicator and no text."
+  },
+  "setupSizeTitle": "Наскільки великим зробити сховище?",
+  "@setupSizeTitle": {
+    "description": "The setup screen step 1. The one question whose answer is permanent."
+  },
+  "setupSizeIrreversible": "Цей вибір назавжди: розмір неможливо змінити пізніше. Сховище, що росло б разом із записами, видавало б, скільки ти написав.",
+  "@setupSizeIrreversible": {
+    "description": "States irreversibility and its reason."
+  },
+  "setupSizeTrade": "Більше — безпечніше, але довше створюється; менше — швидше, але коли вільне місце закінчується, захист слабшає. Обирай значно більше, ніж плануєш використати.",
+  "@setupSizeTrade": {
+    "description": "Nothing on this screen may be chosen quietly."
+  },
+  "setupSizeOption": "«{size} ГБ»",
+  "@setupSizeOption": {
+    "placeholders": {
+      "size": {
+        "type": "int"
+      }
+    },
+    "description": "One size row on the setup screen step 1. Container sizes are whole gigabytes."
+  },
+  "setupEstimateSeconds": "≈ {count} с",
+  "@setupEstimateSeconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "The device's own fill figure, under ninety seconds."
+  },
+  "setupEstimateMinutes": "≈ {count} хв",
+  "@setupEstimateMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "setupNoEstimate": "—",
+  "@setupNoEstimate": {
+    "description": "A probe failed; the size is offered honestly without a figure. Never an error string."
+  },
+  "setupDestroyTitle": "Знищувати все після десятої помилки під час входу?",
+  "@setupDestroyTitle": {
+    "description": "The setup screen step 2."
+  },
+  "setupDestroyTrade": "Вимкнено за замовчуванням. Якщо ввімкнути, десята зарахована помилка звичайним дотиком запускає стирання всіх даних Chaff. Скасувати його не можна. Якщо його перервати, застосунок спробує продовжити під час наступного запуску. Довгі натискання не додають помилок. Створення нового простору залишає лік без змін. Вхід у наявний простір обнуляє лічильник. Якщо телефон не дасть застосунку зберегти це, старі помилки можуть лишитися в ліку. Це не захищає від того, хто вже скопіював пам’ять телефона: звичайні простори в копії й далі відкриваються своїм секретом.",
+  "@setupDestroyTrade": {
+    "description": "Explain default, loss, tap and long-press counting, reset and offline copies."
+  },
+  "setupDestroyOff": "Ні (рекомендовано)",
+  "@setupDestroyOff": {
+    "description": "The default answer to step 2."
+  },
+  "setupDestroyOn": "Так",
+  "@setupDestroyOn": {
+    "description": "The destructive answer. Its consequences are named entirely by setupDestroyTrade beside it."
+  },
+  "setupDurationTitle": "Наскільки довгим має бути довге натискання?",
+  "@setupDurationTitle": {
+    "description": "The setup screen step 3."
+  },
+  "setupDurationHint": "Довше зручніше в рукавицях або коли тремтять руки.",
+  "@setupDurationHint": {
+    "description": "Why 'longer' exists. Names neither the gesture's meaning nor creation."
+  },
+  "setupDurationStandard": "Звичайне",
+  "@setupDurationStandard": {
+    "description": "kLongPressTimeout, unlabelled as such."
+  },
+  "setupDurationLonger": "Довше",
+  "@setupDurationLonger": {
+    "description": "1000 ms."
+  },
+  "setupQuickExitTitle": "Як виходити негайно?",
+  "@setupQuickExitTitle": {
+    "description": "The setup screen step 4."
+  },
+  "setupQuickExitChord": "Дві кнопки гучності",
+  "setupQuickExitSingle": "Одна кнопка гучності",
+  "@setupQuickExitSingle": {
+    "description": "Any single volume key. Faster, riskier."
+  },
+  "setupBegin": "Створити сховище",
+  "@setupBegin": {
+    "description": "Step 4's forward control — the point of no return."
+  },
+  "setupFilling": "Заповнення сховища…",
+  "@setupFilling": {
+    "description": "The setup screen step 5, shown beside one indeterminate indicator."
+  },
+  "setupFillingHint": "Це не можна пропустити. Перерване заповнення починається спочатку.",
+  "@setupFillingHint": {
+    "description": "Non-skippable, stated in advance rather than discovered."
+  },
+  "setupFailed": "Не вдалося",
+  "@setupFailed": {
+    "description": "Setup's ONLY failure string. Every install cause renders this exact text plus one retry control."
+  },
+  "setupRetry": "Спробувати ще",
+  "@setupRetry": {
+    "description": "Re-enters the fill; an interrupted run leaves only a scratch file that the next run deletes."
+  },
+  "setupNext": "Далі",
+  "@setupNext": {
+    "description": "Steps 1–3 forward control. Steps stay reviewable until step 4's setupBegin."
+  },
+  "setupBack": "Назад",
+  "playbackPlaySemantics": "Відтворити",
+  "@playbackPlaySemantics": {
+    "description": "Read by TalkBack for the playback screen's single control before playback starts."
+  },
+  "playbackStopSemantics": "Зупинити",
+  "@playbackStopSemantics": {
+    "description": "Read by TalkBack for the same control once playback has started. Two keys rather than one, because the control does two things and an accessibility service reads the label, not the glyph."
+  },
+  "playbackBackSemantics": "Назад на 5 секунд",
+  "@playbackBackSemantics": {
+    "description": "Read by TalkBack for the playback screen's jump-back control."
+  },
+  "playbackForwardSemantics": "Вперед на 5 секунд",
+  "@playbackForwardSemantics": {
+    "description": "Read by TalkBack for the playback screen's jump-forward control. The same shape as playbackBackSemantics."
+  },
+  "recordPhotoLabel": "ФОТО",
+  "@recordPhotoLabel": {
+    "description": "The record list's default label for a photograph's row, and the TalkBack label for the photo viewer's image."
+  },
+  "renameFieldSemantics": "Назва",
+  "@renameFieldSemantics": {
+    "description": "Read by TalkBack for the rename screen's field. A screen reader is audible to anyone nearby, so it names the control and says nothing about the application or about which record is being named."
+  },
+  "renameConfirmSemantics": "Підтвердити",
+  "@renameConfirmSemantics": {
+    "description": "Read by TalkBack for the rename screen's confirm control. A separate key from confirmSemantics deliberately: that one belongs to the unlock screen and carries the rule that it must never mention creating a space."
+  },
+  "captureNoteSemantics": "Нотатка",
+  "@captureNoteSemantics": {
+    "description": "Read by TalkBack for the record list's new-note button."
+  },
+  "captureAudioSemantics": "Запис",
+  "@captureAudioSemantics": {
+    "description": "Read by TalkBack for the record list's new-recording button."
+  },
+  "capturePhotoSemantics": "Фото",
+  "@capturePhotoSemantics": {
+    "description": "Read by TalkBack for the record list's new-photograph button. The same word the row's default label uses (recordPhotoLabel), deliberately: one noun for the kind, wherever it appears."
+  },
+  "recordYesterday": "вчора",
+  "@recordYesterday": {
+    "description": "The one relative word the row ever shows: nothing beyond it re-ages under the user, and a screen reader is audible to anyone nearby, so the word says when and nothing else."
+  },
+  "classOrdinary": "Звичайний",
+  "@classOrdinary": {
+    "description": "Everyday path: creates at once, never shows the warning."
+  },
+  "classBurn": "Згорає",
+  "classIgnored": "Якщо цей секрет уже відкриває простір, вибір нічого не змінить.",
+  "@classIgnored": {
+    "description": "Shown on every long press, so it says nothing about whether this secret opens anything — the screen appears before the search precisely so that it cannot."
+  },
+  "classProceed": "Далі",
+  "@classProceed": {
+    "description": "Label of the forward control on the class choice and on the warning. Carried by the node that has the action."
+  },
+  "burnWarningTitle": "Простір, що згорає",
+  "burnWarningAll": "Одне введення аварійного секрету знищує всі простори, що згорають, навіть якщо ти ввів його помилково. Повернути їх у застосунку не можна. Знищення може не вдатися, і застосунок про це не скаже.",
+  "burnWarningStorage": "Місце, яке вони займали, не повертається. Контейнер втрачає його назавжди.",
+  "@burnWarningStorage": {
+    "description": "Point 2: the burned spaces' storage is not recovered."
+  },
+  "burnWarningSuspicion": "Знищення прибирає вміст, але не підозру: що в контейнері зайнято місце, якого не видно, противник і далі може виміряти.",
+  "@burnWarningSuspicion": {
+    "description": "Point 3: what the burn does not do."
+  },
+  "burnWarningUninstall": "Якщо видалити застосунок, простори, що згорають, зникнуть так само. Оновлення їх не зачіпає.",
+  "@burnWarningUninstall": {
+    "description": "A user choosing this class loses the space on a reinstall without any coercion, and the moment of choosing is the one place left to say so."
+  },
+  "burnWarningPermanent": "Вибір робиться зараз. Змінити його потім не можна — ні в той бік, ні в інший.",
+  "@burnWarningPermanent": {
+    "description": "Point 4: the class cannot be changed later."
+  },
+  "burnConfirmQuestion": "Створити простір, що згорає?",
+  "burnConfirm": "Створити",
+  "@burnConfirm": {
+    "description": "The control that creates a burn-class space. Its own label, on its own node."
+  },
+  "duressOpenSemantics": "Ще",
+  "@duressOpenSemantics": {
+    "description": "Read by TalkBack for the record list's corner control, which opens the duress screen. Shown identically in every space — ordinary, burn-class, opened through a duress secret — so it names nothing about the space or the feature."
+  },
+  "duressTitle": "Аварійний секрет",
+  "@duressTitle": {
+    "description": "The duress screen's heading. Named for what it is; never 'panic', 'safe word' or anything that promises protection."
+  },
+  "duressExplain": "Відкриває цей простір, як і звичайний секрет, і водночас знищує всі простори, що згорають. Перевірити його не можна: введений на першому екрані, він спрацює, навіть якщо простір не відкриється. Якщо знищення не вдасться, застосунок про це не скаже.",
+  "@duressExplain": {
+    "description": "What the duress secret does, and the one fact a user cannot learn by trying: trying it is using it. The full account of what a burn does and does not do was given at the burn-class warning."
+  },
+  "duressRemoveNote": "Прибрати його можна, лише ввівши сам аварійний секрет. Застосунок не скаже, чи було що прибирати.",
+  "duressWhen": "Зміна діє, коли ти вийдеш із простору.",
+  "@duressWhen": {
+    "description": "The screen never says 'done' about something the disk does not have yet."
+  },
+  "duressSecretHint": "Секрет",
+  "@duressSecretHint": {
+    "description": "Hint and accessibility label of the duress screen's first field."
+  },
+  "duressRepeatHint": "Ще раз",
+  "@duressRepeatHint": {
+    "description": "Hint and accessibility label of the second field. Typed twice because a duress secret cannot be tried without burning."
+  },
+  "duressAdd": "Додати",
+  "@duressAdd": {
+    "description": "The duress screen's add control. Its label is the button's own text."
+  },
+  "duressRemove": "Прибрати",
+  "@duressRemove": {
+    "description": "The duress screen's remove control. Its label is the button's own text."
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "@@locale": "en",
+  "secretFieldLabel": "",
+  "secretFieldSemantics": "Field",
+  "confirmSemantics": "Confirm",
+  "noteFieldSemantics": "Text",
+  "@noteFieldSemantics": {
+    "description": "Read by TalkBack for the note screen's field. A screen reader is audible to anyone nearby, so it names the control and says nothing about what the application is or what is being written."
+  },
+  "noteEditSemantics": "Edit",
+  "@noteEditSemantics": {
+    "description": "Read by TalkBack for the note screen's control while the note is being viewed."
+  },
+  "noteSaveSemantics": "Save",
+  "@noteSaveSemantics": {
+    "description": "Read by TalkBack for the same control once the note is being edited."
+  },
+  "recordStartSemantics": "Record",
+  "recordStopSemantics": "Stop",
+  "@recordStopSemantics": {
+    "description": "Read by TalkBack for the same control once recording has started. Two keys rather than one, because the control does two things and an accessibility service reads the label, not the icon."
+  },
+  "shutterSemantics": "Take photo",
+  "@shutterSemantics": {
+    "description": "Read by TalkBack for the camera screen's shutter."
+  },
+  "flipCameraSemantics": "Other camera",
+  "@flipCameraSemantics": {
+    "description": "Read by TalkBack for the camera screen's front/back toggle."
+  },
+  "unlockFailed": "Failed",
+  "working": "",
+  "setupSizeTitle": "How large should the container be?",
+  "@setupSizeTitle": {
+    "description": "The setup screen step 1. The one question whose answer is permanent."
+  },
+  "setupSizeIrreversible": "This choice is forever: the size cannot be changed later. A container that grew with your notes would tell anyone how much you had written.",
+  "@setupSizeIrreversible": {
+    "description": "States irreversibility and its reason."
+  },
+  "setupSizeTrade": "Larger is safer but slower to create; smaller is faster, but when free space runs out, protection weakens. Choose far more than you plan to use.",
+  "setupSizeOption": "“{size} GB”",
+  "@setupSizeOption": {
+    "placeholders": {
+      "size": {
+        "type": "int"
+      }
+    }
+  },
+  "setupEstimateSeconds": "≈ {count} s",
+  "@setupEstimateSeconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "setupEstimateMinutes": "≈ {count} min",
+  "@setupEstimateMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "setupNoEstimate": "—",
+  "setupDestroyTitle": "Destroy everything after the tenth failed sign-in?",
+  "setupDestroyTrade": "Off by default. If enabled, the tenth recorded mistake made with a tap starts erasing all data in Chaff. This cannot be cancelled. If interrupted, the app tries to continue the next time it starts. Long presses do not add to the count. Creating a new space keeps the current count. Opening an existing space resets the count. If the phone does not let the app save that, earlier mistakes can stay on the count. This does not protect against someone who already copied the phone’s storage: ordinary spaces in the copy still open with their secret.",
+  "setupDestroyOff": "No (recommended)",
+  "setupDestroyOn": "Yes",
+  "setupDurationTitle": "How long should the long press be?",
+  "setupDurationHint": "A longer press suits gloves or a trembling hand.",
+  "setupDurationStandard": "Standard",
+  "setupDurationLonger": "Longer",
+  "setupQuickExitTitle": "How do you exit immediately?",
+  "setupQuickExitChord": "Two volume keys",
+  "setupQuickExitSingle": "One volume key",
+  "setupBegin": "Create container",
+  "setupFilling": "Filling the container…",
+  "setupFillingHint": "This cannot be skipped. An interrupted fill starts over.",
+  "setupFailed": "Failed",
+  "setupRetry": "Try again",
+  "setupNext": "Next",
+  "setupBack": "Back",
+  "playbackPlaySemantics": "Play",
+  "@playbackPlaySemantics": {
+    "description": "Read by TalkBack for the playback screen's single control before playback starts. It names the action and nothing about what the application is or what the recording contains — a screen reader is audible to anyone nearby."
+  },
+  "playbackStopSemantics": "Stop",
+  "@playbackStopSemantics": {
+    "description": "Read by TalkBack for the same control once playback has started."
+  },
+  "playbackBackSemantics": "Back 5 seconds",
+  "@playbackBackSemantics": {
+    "description": "Read by TalkBack for the playback screen's jump-back control."
+  },
+  "playbackForwardSemantics": "Forward 5 seconds",
+  "@playbackForwardSemantics": {
+    "description": "Read by TalkBack for the playback screen's jump-forward control."
+  },
+  "recordPhotoLabel": "PHOTO",
+  "@recordPhotoLabel": {
+    "description": "The record list's default label for a photograph's row, and the TalkBack label for the photo viewer's image."
+  },
+  "renameFieldSemantics": "Name",
+  "@renameFieldSemantics": {
+    "description": "Read by TalkBack for the rename screen's field. A screen reader is audible to anyone nearby, so it names the control and says nothing about the application or about which record is being named."
+  },
+  "renameConfirmSemantics": "Confirm",
+  "@renameConfirmSemantics": {
+    "description": "Read by TalkBack for the rename screen's confirm control. Separate from confirmSemantics, which belongs to the unlock screen and must never mention creating a space."
+  },
+  "captureNoteSemantics": "Note",
+  "@captureNoteSemantics": {
+    "description": "Read by TalkBack for the record list's new-note button."
+  },
+  "captureAudioSemantics": "Recording",
+  "@captureAudioSemantics": {
+    "description": "Read by TalkBack for the record list's new-recording button. Deliberately not the verb the recording screen's start control uses."
+  },
+  "capturePhotoSemantics": "Photograph",
+  "@capturePhotoSemantics": {
+    "description": "Read by TalkBack for the record list's new-photograph button."
+  },
+  "recordYesterday": "yesterday",
+  "@recordYesterday": {
+    "description": "Mirror of the Ukrainian key: the record list's trailing time on a record made on the previous calendar day. English is the mirror, not the product locale."
+  },
+  "classOrdinary": "Ordinary",
+  "@classOrdinary": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "classBurn": "Burns",
+  "@classBurn": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "classIgnored": "If this secret already opens a space, the choice changes nothing.",
+  "@classIgnored": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "classProceed": "Next",
+  "@classProceed": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "burnWarningTitle": "A space that burns",
+  "@burnWarningTitle": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "burnWarningAll": "One use of the duress secret destroys every space that burns, even when you typed it by mistake. The app cannot bring them back. The destruction can fail, and the app will not tell you.",
+  "@burnWarningAll": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "burnWarningStorage": "The room they took is not returned. The container loses it for ever.",
+  "@burnWarningStorage": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "burnWarningSuspicion": "Destruction removes the content, not the suspicion: an adversary can still measure that part of the container is in use by something they cannot see.",
+  "@burnWarningSuspicion": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "burnWarningUninstall": "Uninstalling the app makes spaces that burn disappear in the same way. Updates do not touch them.",
+  "@burnWarningUninstall": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "burnWarningPermanent": "The choice is made now. It cannot be changed later, in either direction.",
+  "@burnWarningPermanent": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "burnConfirmQuestion": "Create a space that burns?",
+  "@burnConfirmQuestion": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "burnConfirm": "Create",
+  "@burnConfirm": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "duressOpenSemantics": "More",
+  "@duressOpenSemantics": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "duressTitle": "Duress secret",
+  "@duressTitle": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "duressExplain": "Opens this space like the everyday secret, and at the same moment destroys every space that burns. It cannot be tested: typed on the first screen, it fires even if the space does not open. If the destruction fails, the app will not tell you.",
+  "@duressExplain": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "duressRemoveNote": "It can be removed only by typing the duress secret itself. The app will not say whether there was anything to remove.",
+  "@duressRemoveNote": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "duressWhen": "The change takes effect when you leave the space.",
+  "@duressWhen": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "duressSecretHint": "Secret",
+  "@duressSecretHint": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "duressRepeatHint": "Again",
+  "@duressRepeatHint": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "duressAdd": "Add",
+  "@duressAdd": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  },
+  "duressRemove": "Remove",
+  "@duressRemove": {
+    "description": "Mirror of the Ukrainian key. English is the mirror, not the product locale."
+  }
+}

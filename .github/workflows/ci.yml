@@ -1,0 +1,68 @@
+# Chaff's continuous integration.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  analyze-and-host-suite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      # Every pin comes from the file that owns it, never from a literal here.
+      - name: Read the pinned toolchain
+        id: pins
+        run: |
+          . tool/toolchain-versions.sh
+          . tool/libsodium-version.sh
+          echo "flutter=$FLUTTER_VERSION"  >> "$GITHUB_OUTPUT"
+          echo "sodium=$VERSION"           >> "$GITHUB_OUTPUT"
+          echo "sodium_sha=${SHA256:0:8}"  >> "$GITHUB_OUTPUT"
+
+      # The mirrored pins in `tool/toolchain-versions.sh` are copies of values
+      # enforced elsewhere (Gradle's wrapper properties, AGP and Kotlin in
+      # `settings.gradle.kts`).
+      - name: Verify the toolchain pins agree
+        run: tool/toolchain-versions.sh --check
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ steps.pins.outputs.flutter }}
+          channel: stable
+          cache: true
+
+      # The host suite loads the system libsodium on Linux
+      # (`libsodium_bindings.dart`).
+      - name: Cache host libsodium build
+        uses: actions/cache@v5
+        with:
+          path: .build/libsodium
+          key: libsodium-host-${{ runner.os }}-${{ steps.pins.outputs.sodium }}-${{ steps.pins.outputs.sodium_sha }}
+
+      - name: Build and install libsodium
+        run: tool/build_libsodium_host.sh
+
+      # An SDK pin is not enough if pub silently rewrites an incompatible lock.
+      - run: flutter pub get --enforce-lockfile
+      - run: flutter analyze --fatal-infos
+
+      # The job log is truncated in the UI and expires; the JSON report keeps
+      # every test's name, its outcome, its printed output and its stack, so a
+      # failure can be read in full after the fact.
+      - name: Host suite
+        run: |
+          echo "runner cores: $(nproc)"
+          flutter test --file-reporter json:build/host-suite.json
+
+      - name: Keep the full test report of a red run
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: host-suite-report
+          path: build/host-suite.json
+          retention-days: 90

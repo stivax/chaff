@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The two tokens the platform needs before Flutter draws a frame. -->
+<resources>
+    <!-- ChaffColors.voidGround -->
+    <color name="ink_void">#0B0C0B</color>
+</resources>
